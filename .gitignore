@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+instance/*.db
+flaskblog/static/profile_pics/*
+!flaskblog/static/profile_pics/default.jpg
